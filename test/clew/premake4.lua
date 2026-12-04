@@ -1,27 +1,9 @@
+void setup() {
+  Serial.begin(115200);
+  Serial.println("ESP32 Started");
+}
 
-
-project ("Test_clew")
-
-	language "C++"
-			
-	kind "ConsoleApp"
-	
-	includedirs {"../../src/clew"}
-	
-	if os.is("Windows") then 
-		defines { "WIN32" }
-		links {"Ws2_32","Winmm"}
-	end
-	if os.is("Linux") then
-		links {"dl"}
-	end
-	if os.is("MacOSX") then
-	end		
-		
-	
-	files {
-		"clewTest.cpp",
-		"../../src/clew/clew.c",
-		"../../src/clew/clew.h"
-	}
-
+void loop() {
+  Serial.println("Running...");
+  delay(1000);
+}
