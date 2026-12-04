@@ -1,7 +1,9 @@
-IF(BUILD_BULLET3)
-	#SUBDIRS( TestBullet3OpenCL )
-	SUBDIRS(  InverseDynamics SharedMemory )
-ENDIF(BUILD_BULLET3)
+void setup() {
+  Serial.begin(115200);
+  Serial.println("ESP32 Started");
+}
 
-SUBDIRS(  gtest-1.7.0 collision BulletDynamics )
-
+void loop() {
+  Serial.println("Running...");
+  delay(1000);
+}
